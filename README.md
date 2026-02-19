@@ -15,6 +15,7 @@ JavaScript (ES6+)
 Bootstrap
 
 🛠️ Projects I’ve Built
+
 🍰 Baking Website
 
 A beautifully designed baking website showcasing pastries, layouts, and user-friendly sections.
